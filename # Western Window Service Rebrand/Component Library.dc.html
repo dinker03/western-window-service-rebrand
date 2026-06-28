@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>* { box-sizing:border-box; } body { margin:0; } input::placeholder { color:#9AA6AC; }</style>
+</helmet>
+<div style="background:#F4EFE4; color:#15262E; font-family:'Hanken Grotesk',sans-serif; -webkit-font-smoothing:antialiased; line-height:1.5; padding:64px 28px 100px;">
+  <div style="max-width:1180px; margin:0 auto;">
+
+    <!-- header -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:#A2392A; margin-bottom:14px;">Design System · Component Library</div>
+    <h1 style="font-family:'Archivo',sans-serif; font-weight:900; font-size:clamp(34px,5vw,58px); line-height:0.96; letter-spacing:-0.025em; margin:0 0 14px;">Components, built to ship.</h1>
+    <p style="font-size:18px; color:#3D4A52; max-width:660px; margin:0 0 50px;">The working kit for web and product — buttons, forms, cards, navigation, and data, all on the Western Window system. Inputs and toggles below are live; click them.</p>
+
+    <!-- FOUNDATIONS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Foundations</div>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-bottom:54px;">
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:26px;">
+        <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:16px; margin-bottom:18px;">Radius</div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#E7EDF0; border:1.5px solid #1E4A5F; border-radius:6px;"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">6 · controls</span></div>
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#E7EDF0; border:1.5px solid #1E4A5F; border-radius:11px;"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">11 · buttons</span></div>
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#E7EDF0; border:1.5px solid #1E4A5F; border-radius:16px;"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">16 · cards</span></div>
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#E7EDF0; border:1.5px solid #1E4A5F; border-radius:999px;"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">999 · pills</span></div>
+        </div>
+      </div>
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:26px;">
+        <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:16px; margin-bottom:18px;">Elevation</div>
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#fff; border-radius:8px; box-shadow:0 1px 3px rgba(21,38,46,0.12);"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">sm · rest</span></div>
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#fff; border-radius:8px; box-shadow:0 8px 20px rgba(21,38,46,0.12);"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">md · hover</span></div>
+          <div style="display:flex; align-items:center; gap:12px;"><div style="width:42px; height:30px; background:#fff; border-radius:8px; box-shadow:0 18px 40px rgba(21,38,46,0.18);"></div><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A;">lg · overlay</span></div>
+        </div>
+      </div>
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:26px;">
+        <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:16px; margin-bottom:18px;">Spacing</div>
+        <div style="display:flex; align-items:flex-end; gap:8px; height:90px;">
+          <div style="width:18px; background:#D9963A; height:16%;"></div><div style="width:18px; background:#D9963A; height:28%;"></div><div style="width:18px; background:#D9963A; height:44%;"></div><div style="width:18px; background:#D9963A; height:66%;"></div><div style="width:18px; background:#D9963A; height:100%;"></div>
+        </div>
+        <div style="font-family:'Spline Sans Mono',monospace; font-size:11px; color:#52606A; margin-top:12px;">4 · 8 · 12 · 18 · 28 px</div>
+      </div>
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:26px;">
+        <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:16px; margin-bottom:18px;">Motion</div>
+        <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; color:#52606A; line-height:2;">120ms · tap<br>150ms · hover lift<br>200ms · card raise<br>ease-out default</div>
+      </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Buttons</div>
+    <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:38px; margin-bottom:54px;">
+      <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-bottom:24px;">
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#D9963A; color:#15262E; border:none; border-radius:11px; padding:14px 24px; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, background .15s ease;" style-hover="background:#C9852C; transform:translateY(-2px); box-shadow:0 8px 18px rgba(217,150,58,0.35);" style-active="transform:translateY(0) scale(0.97);">Primary</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#1E4A5F; color:#F4EFE4; border:none; border-radius:11px; padding:14px 24px; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;" style-hover="transform:translateY(-2px); box-shadow:0 8px 18px rgba(30,74,95,0.32);" style-active="transform:translateY(0) scale(0.97);">Secondary</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:transparent; color:#1E4A5F; border:1.5px solid #1E4A5F; border-radius:11px; padding:13px 23px; cursor:pointer; transition:background .15s ease, color .15s ease;" style-hover="background:#1E4A5F; color:#F4EFE4;">Outline</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:transparent; color:#52606A; border:none; border-radius:11px; padding:13px 14px; cursor:pointer; transition:color .15s ease;" style-hover="color:#A2392A;">Ghost</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#A2392A; color:#F4EFE4; border:none; border-radius:11px; padding:14px 24px; cursor:pointer; transition:transform .15s ease;" style-hover="transform:translateY(-2px);">Danger</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#E7EDF0; color:#9AA6AC; border:none; border-radius:11px; padding:14px 24px; cursor:not-allowed;">Disabled</button>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:13px; background:#D9963A; color:#15262E; border:none; border-radius:9px; padding:9px 16px; cursor:pointer;">Small</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:17px; background:#D9963A; color:#15262E; border:none; border-radius:12px; padding:18px 30px; cursor:pointer;">Large</button>
+        <button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#1E4A5F; color:#F4EFE4; border:none; border-radius:11px; padding:14px 22px; cursor:pointer; display:inline-flex; align-items:center; gap:9px;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D9963A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Find a part</button>
+        <button aria-label="Add" style="font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; background:#D9963A; color:#15262E; border:none; border-radius:11px; width:48px; height:48px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15262E" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+        <!-- quantity stepper -->
+        <div style="display:inline-flex; align-items:center; border:1.5px solid #E0D8C7; border-radius:11px; overflow:hidden;">
+          <button onClick="{{ dec }}" aria-label="Decrease" style="background:#FBF8F1; border:none; width:42px; height:46px; cursor:pointer; font-size:20px; color:#1E4A5F;">−</button>
+          <div style="width:48px; text-align:center; font-family:'Spline Sans Mono',monospace; font-weight:500; font-size:15px;">{{ qty }}</div>
+          <button onClick="{{ inc }}" aria-label="Increase" style="background:#FBF8F1; border:none; width:42px; height:46px; cursor:pointer; font-size:20px; color:#1E4A5F;">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM CONTROLS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Form controls</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:54px;">
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:38px; display:flex; flex-direction:column; gap:20px;">
+        <div>
+          <label style="display:block; font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#52606A; margin-bottom:8px;">Full name</label>
+          <input placeholder="Art Engelmann" style="width:100%; font-family:'Hanken Grotesk',sans-serif; font-size:15px; border:1.5px solid #E0D8C7; border-radius:10px; padding:13px 15px; outline:none; color:#15262E; transition:border-color .15s ease;" style-focus="border-color:#1E4A5F;">
+        </div>
+        <div>
+          <label style="display:block; font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#52606A; margin-bottom:8px;">Search parts</label>
+          <div style="display:flex; align-items:center; border:1.5px solid #E0D8C7; border-radius:10px; padding:0 14px;" style-focus-within="border-color:#1E4A5F;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7C8990" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+            <input placeholder="Casement operator, LH…" style="flex:1; font-family:'Hanken Grotesk',sans-serif; font-size:15px; border:none; padding:13px 12px; outline:none; color:#15262E; background:transparent;">
+          </div>
+        </div>
+        <div>
+          <label style="display:block; font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#A2392A; margin-bottom:8px;">Email · error state</label>
+          <input value="art@@" style="width:100%; font-family:'Hanken Grotesk',sans-serif; font-size:15px; border:1.5px solid #A2392A; border-radius:10px; padding:13px 15px; outline:none; color:#15262E; background:#FCF3F1;">
+          <div style="font-size:12.5px; color:#A2392A; margin-top:6px;">Enter a valid email address.</div>
+        </div>
+      </div>
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:38px; display:flex; flex-direction:column; gap:22px;">
+        <div>
+          <label style="display:block; font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#52606A; margin-bottom:8px;">Service type</label>
+          <select style="width:100%; font-family:'Hanken Grotesk',sans-serif; font-size:15px; border:1.5px solid #E0D8C7; border-radius:10px; padding:13px 15px; outline:none; color:#15262E; background:#fff; cursor:pointer;"><option>Glass replacement</option><option>Screen repair</option><option>Sliding door</option><option>Crank operator</option></select>
+        </div>
+        <!-- toggles -->
+        <div style="display:flex; align-items:center; justify-content:space-between;">
+          <span style="font-size:15px; color:#15262E;">On-location service</span>
+          <sc-if value="{{ t1 }}" hint-placeholder-val="{{ true }}"><div onClick="{{ flipT1 }}" style="width:50px; height:28px; border-radius:999px; background:#1E4A5F; position:relative; cursor:pointer; transition:background .15s ease;"><div style="position:absolute; top:3px; left:25px; width:22px; height:22px; border-radius:50%; background:#fff; transition:left .15s ease;"></div></div></sc-if>
+          <sc-if value="{{ t1off }}" hint-placeholder-val="{{ false }}"><div onClick="{{ flipT1 }}" style="width:50px; height:28px; border-radius:999px; background:#D3D9C9; position:relative; cursor:pointer;"><div style="position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:50%; background:#fff;"></div></div></sc-if>
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between;">
+          <span style="font-size:15px; color:#15262E;">Email me a copy of the quote</span>
+          <sc-if value="{{ t2 }}" hint-placeholder-val="{{ false }}"><div onClick="{{ flipT2 }}" style="width:50px; height:28px; border-radius:999px; background:#1E4A5F; position:relative; cursor:pointer;"><div style="position:absolute; top:3px; left:25px; width:22px; height:22px; border-radius:50%; background:#fff;"></div></div></sc-if>
+          <sc-if value="{{ t2off }}" hint-placeholder-val="{{ true }}"><div onClick="{{ flipT2 }}" style="width:50px; height:28px; border-radius:999px; background:#D3D9C9; position:relative; cursor:pointer;"><div style="position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:50%; background:#fff;"></div></div></sc-if>
+        </div>
+        <!-- checkbox + radio -->
+        <div style="display:flex; gap:30px;">
+          <div>
+            <div style="font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#52606A; margin-bottom:10px;">Checkbox</div>
+            <label style="display:flex; align-items:center; gap:9px; font-size:14.5px; margin-bottom:8px; cursor:pointer;"><span style="width:20px; height:20px; border-radius:5px; background:#1E4A5F; display:inline-flex; align-items:center; justify-content:center;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Residential</label>
+            <label style="display:flex; align-items:center; gap:9px; font-size:14.5px; cursor:pointer;"><span style="width:20px; height:20px; border-radius:5px; border:1.5px solid #C7CFC2;"></span>Commercial</label>
+          </div>
+          <div>
+            <div style="font-family:'Spline Sans Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#52606A; margin-bottom:10px;">Radio</div>
+            <label style="display:flex; align-items:center; gap:9px; font-size:14.5px; margin-bottom:8px; cursor:pointer;"><span style="width:20px; height:20px; border-radius:50%; border:2px solid #1E4A5F; display:inline-flex; align-items:center; justify-content:center;"><span style="width:10px; height:10px; border-radius:50%; background:#1E4A5F;"></span></span>Repair</label>
+            <label style="display:flex; align-items:center; gap:9px; font-size:14.5px; cursor:pointer;"><span style="width:20px; height:20px; border-radius:50%; border:2px solid #C7CFC2;"></span>Buy parts</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BADGES + ALERTS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Badges, tags &amp; alerts</div>
+    <div style="display:grid; grid-template-columns:0.8fr 1.2fr; gap:18px; margin-bottom:54px;">
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:34px;">
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:#1E4A5F; color:#F4EFE4; border-radius:999px; padding:7px 14px;">In stock</span>
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:#F0E7D2; color:#8A6A1E; border-radius:999px; padding:7px 14px;">Special order</span>
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:#F4DDD8; color:#A2392A; border-radius:999px; padding:7px 14px;">Discontinued</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; border:1px solid #E0D8C7; color:#52606A; border-radius:999px; padding:6px 13px;">Casement</span>
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; border:1px solid #E0D8C7; color:#52606A; border-radius:999px; padding:6px 13px;">Double-hung</span>
+          <span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; border:1px solid #E0D8C7; color:#52606A; border-radius:999px; padding:6px 13px;">Slider</span>
+          <span style="display:inline-flex; align-items:center; gap:6px; font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:#E7EDF0; color:#1E4A5F; border-radius:999px; padding:6px 12px;">Brass <span style="cursor:pointer;">×</span></span>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <div style="display:flex; gap:12px; align-items:flex-start; background:#E7EDF0; border-left:3px solid #1E4A5F; border-radius:10px; padding:15px 18px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:1px;"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg><div style="font-size:14.5px; color:#234B5E;"><b>Heads up.</b> Discontinued parts may take 3–5 days to source from our archive.</div></div>
+        <div style="display:flex; gap:12px; align-items:flex-start; background:#E4F0E6; border-left:3px solid #1F8A5B; border-radius:10px; padding:15px 18px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F8A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:1px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><div style="font-size:14.5px; color:#1B6B47;"><b>Quote sent.</b> A copy is on its way to your inbox.</div></div>
+        <div style="display:flex; gap:12px; align-items:flex-start; background:#FBF1DE; border-left:3px solid #D9963A; border-radius:10px; padding:15px 18px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B97A26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:1px;"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><div style="font-size:14.5px; color:#8A6A1E;"><b>Measure twice.</b> Custom storms are built to your exact opening — final.</div></div>
+        <div style="display:flex; gap:12px; align-items:flex-start; background:#F7E4E0; border-left:3px solid #A2392A; border-radius:10px; padding:15px 18px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A2392A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:1px;"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg><div style="font-size:14.5px; color:#8C3122;"><b>Out of area.</b> That ZIP is outside our Northeast Ohio service range.</div></div>
+      </div>
+    </div>
+
+    <!-- CARDS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Cards</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:54px;">
+      <!-- service -->
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:28px; transition:transform .2s ease, box-shadow .2s ease; cursor:pointer;" style-hover="transform:translateY(-4px); box-shadow:0 18px 38px rgba(21,38,46,0.1);">
+        <div style="width:48px; height:48px; border-radius:11px; background:#F4EFE4; display:flex; align-items:center; justify-content:center; margin-bottom:18px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1.5"/><path d="M3 9 L10 12 L7 16 L13 14 L21 18"/></svg></div>
+        <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:19px;">Glass replacement</div>
+        <p style="font-size:14.5px; color:#52606A; margin:8px 0 0;">Cracked or fogged units measured and replaced on location.</p>
+      </div>
+      <!-- part / catalog -->
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; overflow:hidden;">
+        <div style="background:#F4EFE4; height:120px; display:flex; align-items:center; justify-content:center; border-bottom:1px solid #E0D8C7;"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="13" height="18" rx="1.5"/><path d="M10.5 3 V21"/><circle cx="19" cy="18" r="2"/><path d="M17.6 16.6 L15 14"/></svg></div>
+        <div style="padding:20px;">
+          <div style="font-family:'Spline Sans Mono',monospace; font-size:11px; color:#7C8990; letter-spacing:0.04em;">WWS-1958-AL</div>
+          <div style="font-family:'Archivo',sans-serif; font-weight:800; font-size:16px; margin:4px 0 10px;">Casement operator · LH</div>
+          <div style="display:flex; align-items:center; justify-content:space-between;"><span style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:#1E4A5F; color:#F4EFE4; border-radius:999px; padding:5px 11px;">In stock</span><button style="font-family:'Archivo',sans-serif; font-weight:700; font-size:13px; background:#D9963A; color:#15262E; border:none; border-radius:8px; padding:8px 14px; cursor:pointer;">Add</button></div>
+        </div>
+      </div>
+      <!-- stat -->
+      <div style="background:#1E4A5F; color:#F4EFE4; border-radius:16px; padding:28px; display:flex; flex-direction:column; justify-content:center;">
+        <div style="font-family:'Archivo',sans-serif; font-weight:900; font-size:44px; line-height:1; letter-spacing:-0.02em;">4,200<span style="color:#D9963A;">+</span></div>
+        <div style="font-family:'Spline Sans Mono',monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:#9FB3BC; margin-top:10px;">Parts in stock · 150+ makers</div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Tabs &amp; navigation</div>
+    <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:34px; margin-bottom:18px;">
+      <div style="display:flex; gap:6px; border-bottom:1px solid #E0D8C7; margin-bottom:22px;">
+        <div onClick="{{ setTab0 }}" style="padding:12px 18px; cursor:pointer; font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; color:{{ tab0color }}; border-bottom:2.5px solid {{ tab0bar }}; margin-bottom:-1px;">Residential</div>
+        <div onClick="{{ setTab1 }}" style="padding:12px 18px; cursor:pointer; font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; color:{{ tab1color }}; border-bottom:2.5px solid {{ tab1bar }}; margin-bottom:-1px;">Commercial</div>
+        <div onClick="{{ setTab2 }}" style="padding:12px 18px; cursor:pointer; font-family:'Archivo',sans-serif; font-weight:700; font-size:15px; color:{{ tab2color }}; border-bottom:2.5px solid {{ tab2bar }}; margin-bottom:-1px;">Parts desk</div>
+      </div>
+      <sc-if value="{{ isTab0 }}" hint-placeholder-val="{{ true }}"><p style="font-size:15.5px; color:#3D4A52; margin:0; max-width:640px;">On-location repair for homes — glass, screens, cranks, balances, and sliders, diagnosed and fixed in your driveway. Same-trip when the part's on the truck.</p></sc-if>
+      <sc-if value="{{ isTab1 }}" hint-placeholder-val="{{ false }}"><p style="font-size:15.5px; color:#3D4A52; margin:0; max-width:640px;">Property managers and facilities teams: scheduled maintenance, storefront glass, and slider repair across portfolios. One crew, every building.</p></sc-if>
+      <sc-if value="{{ isTab2 }}" hint-placeholder-val="{{ false }}"><p style="font-size:15.5px; color:#3D4A52; margin:0; max-width:640px;">Walk-in parts counter — bring your broken hardware and we'll match it from 4,200+ items, including discontinued and one-of-a-kind pieces.</p></sc-if>
+    </div>
+    <!-- breadcrumb + pagination -->
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:54px;">
+      <div style="display:flex; align-items:center; gap:8px; font-family:'Spline Sans Mono',monospace; font-size:12.5px; color:#7C8990;"><span>Home</span><span>/</span><span>Parts</span><span>/</span><span style="color:#1E4A5F;">Casement</span></div>
+      <div style="display:flex; gap:6px;">
+        <div style="width:38px; height:38px; border-radius:9px; border:1px solid #E0D8C7; display:flex; align-items:center; justify-content:center; color:#7C8990; cursor:pointer;">‹</div>
+        <div style="width:38px; height:38px; border-radius:9px; background:#1E4A5F; color:#F4EFE4; display:flex; align-items:center; justify-content:center; font-family:'Archivo',sans-serif; font-weight:700;">1</div>
+        <div style="width:38px; height:38px; border-radius:9px; border:1px solid #E0D8C7; display:flex; align-items:center; justify-content:center; cursor:pointer;">2</div>
+        <div style="width:38px; height:38px; border-radius:9px; border:1px solid #E0D8C7; display:flex; align-items:center; justify-content:center; cursor:pointer;">3</div>
+        <div style="width:38px; height:38px; border-radius:9px; border:1px solid #E0D8C7; display:flex; align-items:center; justify-content:center; color:#7C8990; cursor:pointer;">›</div>
+      </div>
+    </div>
+
+    <!-- ACCORDION + TABLE -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">Accordion &amp; data table</div>
+    <div style="display:grid; grid-template-columns:1fr 1.25fr; gap:18px; margin-bottom:54px;">
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:14px 28px;">
+        <div style="border-bottom:1px solid #ECE4D5;">
+          <div onClick="{{ toggleFaq0 }}" style="display:flex; align-items:center; justify-content:space-between; padding:20px 0; cursor:pointer;"><span style="font-family:'Archivo',sans-serif; font-weight:700; font-size:16px;">Do you replace windows?</span><span style="font-family:'Spline Sans Mono',monospace; font-size:20px; color:#D9963A;">{{ faq0sign }}</span></div>
+          <sc-if value="{{ faqOpen0 }}" hint-placeholder-val="{{ true }}"><p style="font-size:14.5px; color:#52606A; margin:0 0 20px;">No — we repair them. That's the whole point: fix the problem without the cost and mess of full replacement.</p></sc-if>
+        </div>
+        <div style="border-bottom:1px solid #ECE4D5;">
+          <div onClick="{{ toggleFaq1 }}" style="display:flex; align-items:center; justify-content:space-between; padding:20px 0; cursor:pointer;"><span style="font-family:'Archivo',sans-serif; font-weight:700; font-size:16px;">Can you find old parts?</span><span style="font-family:'Spline Sans Mono',monospace; font-size:20px; color:#D9963A;">{{ faq1sign }}</span></div>
+          <sc-if value="{{ faqOpen1 }}" hint-placeholder-val="{{ false }}"><p style="font-size:14.5px; color:#52606A; margin:0 0 20px;">Usually. We stock 4,200+ parts from 150+ manufacturers, including discontinued and one-of-a-kind hardware.</p></sc-if>
+        </div>
+        <div>
+          <div onClick="{{ toggleFaq2 }}" style="display:flex; align-items:center; justify-content:space-between; padding:20px 0; cursor:pointer;"><span style="font-family:'Archivo',sans-serif; font-weight:700; font-size:16px;">Where do you work?</span><span style="font-family:'Spline Sans Mono',monospace; font-size:20px; color:#D9963A;">{{ faq2sign }}</span></div>
+          <sc-if value="{{ faqOpen2 }}" hint-placeholder-val="{{ false }}"><p style="font-size:14.5px; color:#52606A; margin:0 0 20px;">Across Northeast Ohio — residential driveways and commercial buildings alike.</p></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; overflow:hidden;">
+        <div style="display:grid; grid-template-columns:1.2fr 2fr 1fr 0.8fr; gap:12px; padding:14px 22px; background:#FBF8F1; border-bottom:1px solid #E0D8C7; font-family:'Spline Sans Mono',monospace; font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#7C8990;"><span>Part #</span><span>Description</span><span>Maker</span><span>Status</span></div>
+        <div style="display:grid; grid-template-columns:1.2fr 2fr 1fr 0.8fr; gap:12px; padding:15px 22px; border-bottom:1px solid #F1EADC; align-items:center; font-size:13.5px;"><span style="font-family:'Spline Sans Mono',monospace; color:#52606A;">1958-AL</span><span>Casement operator, LH</span><span style="color:#52606A;">Truth</span><span><span style="font-family:'Spline Sans Mono',monospace; font-size:10px; text-transform:uppercase; background:#1E4A5F; color:#F4EFE4; border-radius:999px; padding:4px 9px;">Stock</span></span></div>
+        <div style="display:grid; grid-template-columns:1.2fr 2fr 1fr 0.8fr; gap:12px; padding:15px 22px; border-bottom:1px solid #F1EADC; align-items:center; font-size:13.5px;"><span style="font-family:'Spline Sans Mono',monospace; color:#52606A;">2204-BR</span><span>Balance spring, 22"</span><span style="color:#52606A;">Caldwell</span><span><span style="font-family:'Spline Sans Mono',monospace; font-size:10px; text-transform:uppercase; background:#F0E7D2; color:#8A6A1E; border-radius:999px; padding:4px 9px;">Order</span></span></div>
+        <div style="display:grid; grid-template-columns:1.2fr 2fr 1fr 0.8fr; gap:12px; padding:15px 22px; border-bottom:1px solid #F1EADC; align-items:center; font-size:13.5px;"><span style="font-family:'Spline Sans Mono',monospace; color:#52606A;">0071-SL</span><span>Sliding door roller, tandem</span><span style="color:#52606A;">Acme</span><span><span style="font-family:'Spline Sans Mono',monospace; font-size:10px; text-transform:uppercase; background:#1E4A5F; color:#F4EFE4; border-radius:999px; padding:4px 9px;">Stock</span></span></div>
+        <div style="display:grid; grid-template-columns:1.2fr 2fr 1fr 0.8fr; gap:12px; padding:15px 22px; align-items:center; font-size:13.5px;"><span style="font-family:'Spline Sans Mono',monospace; color:#52606A;">1142-LK</span><span>Sash lock, cam-action</span><span style="color:#52606A;">Amesbury</span><span><span style="font-family:'Spline Sans Mono',monospace; font-size:10px; text-transform:uppercase; background:#F4DDD8; color:#A2392A; border-radius:999px; padding:4px 9px;">Disc.</span></span></div>
+      </div>
+    </div>
+
+    <!-- ICONOGRAPHY -->
+    <div style="font-family:'Spline Sans Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:#7C8990; margin-bottom:20px;">UI icon set · 24px grid, 1.7 stroke</div>
+    <div style="background:#fff; border:1px solid #E0D8C7; border-radius:16px; padding:30px; display:grid; grid-template-columns:repeat(9,1fr); gap:14px;">
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v4H4zM4 14h16v6H4z"/><path d="M8 8v6"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a1.4 1.4 0 0 0 2 2l6-6a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2 2.5-2.5z"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.3 2.3 7.3L12 16.7 5.7 21l2.3-7.3-6-4.3h7.6z"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+      <div style="aspect-ratio:1; border:1px solid #F1EADC; border-radius:11px; display:flex; align-items:center; justify-content:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E4A5F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = { tab: 0, faq: 0, t1: true, t2: false, qty: 1 };
+  renderVals() {
+    const s = this.state;
+    const barOn = '#D9963A', barOff = 'transparent';
+    const colOn = '#15262E', colOff = '#7C8990';
+    return {
+      qty: s.qty,
+      inc: () => this.setState({ qty: s.qty + 1 }),
+      dec: () => this.setState({ qty: Math.max(1, s.qty - 1) }),
+      t1: s.t1, t1off: !s.t1, flipT1: () => this.setState({ t1: !s.t1 }),
+      t2: s.t2, t2off: !s.t2, flipT2: () => this.setState({ t2: !s.t2 }),
+      isTab0: s.tab === 0, isTab1: s.tab === 1, isTab2: s.tab === 2,
+      setTab0: () => this.setState({ tab: 0 }),
+      setTab1: () => this.setState({ tab: 1 }),
+      setTab2: () => this.setState({ tab: 2 }),
+      tab0color: s.tab === 0 ? colOn : colOff, tab0bar: s.tab === 0 ? barOn : barOff,
+      tab1color: s.tab === 1 ? colOn : colOff, tab1bar: s.tab === 1 ? barOn : barOff,
+      tab2color: s.tab === 2 ? colOn : colOff, tab2bar: s.tab === 2 ? barOn : barOff,
+      faqOpen0: s.faq === 0, faqOpen1: s.faq === 1, faqOpen2: s.faq === 2,
+      faq0sign: s.faq === 0 ? '–' : '+', faq1sign: s.faq === 1 ? '–' : '+', faq2sign: s.faq === 2 ? '–' : '+',
+      toggleFaq0: () => this.setState({ faq: s.faq === 0 ? -1 : 0 }),
+      toggleFaq1: () => this.setState({ faq: s.faq === 1 ? -1 : 1 }),
+      toggleFaq2: () => this.setState({ faq: s.faq === 2 ? -1 : 2 })
+    };
+  }
+}
+</script>
+</body>
+</html>
